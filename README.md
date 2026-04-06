@@ -80,4 +80,4 @@ With a responsive UI and a multi-threaded engine, ZMacro delivers **frame-perfec
 
 ### 📦 Installation
 
-#### Go to [Releases](https://github.com/zaidbyte/ZMacro/releases/tag/v1.0.0)
+#### Go to [Releases](https://github.com/zaidbyte/ZMacro/releases)
